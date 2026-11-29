@@ -1,0 +1,20 @@
+{
+  "raw_hashes_verified": true,
+  "processed_hashes_verified": true,
+  "frozen_models_verified": true,
+  "confusion_counts_verified_by": "scripts/shoreline_report.py",
+  "packages": {
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1"
+  },
+  "source_hashes": {
+    "scripts/shoreline_1.py": "0f1910c1dd0d47d4dcc543e14ebf211c2c9aaab3435136bc73ea561ba9f3020b",
+    "scripts/shoreline_report.py": "0cfd0913650370aff8a2a76bfa27b4f2cf83015eaaf9d831de23d2c65bc8d98d",
+    "scripts/prepare_lighthouse_ocean.py": "fd1d319b33bfb74c878e2dd5e5e075d0659384f3abcf6d6c1360b00996a02390",
+    "src/baselines/lstm_baseline.py": "e56d05fadc552d57c666f18791adad5a2e073862d3c0a4fa3d914efeeb11d943",
+    "src/sequential/cusum.py": "8c1a6e0ee3501765a92366f8acd7f09d2fd35a7caf503b66efc762b63278e55b"
+  }
+}
