@@ -1,0 +1,8 @@
+{
+  "warmup_samples": 50,
+  "measured_samples": 500,
+  "threads": 1,
+  "scope": "Inference and window/error construction only. Telemetry feature extraction, disk I/O and sensor delivery excluded; no onboard deployment claim.",
+  "ensemble": "Shared predictor cost plus sequential MLP/SVM/HGB prediction calls; excludes negligible vote reduction.",
+  "adaptive": "See adaptive_summary.json for full-stream state agreement and single-step P95."
+}

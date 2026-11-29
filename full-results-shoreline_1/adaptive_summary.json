@@ -1,0 +1,21 @@
+{
+  "alarm_disagreements": 0,
+  "state_disagreements": 0,
+  "mean_trees": 87.90493933643839,
+  "p95_trees": 105.0,
+  "total_trees": 200,
+  "tree_reduction_fraction": 0.560475303317808,
+  "score_max_abs_error_vs_native": 0.0,
+  "timing_scope": "JIT excluded; features precomputed. Single-row and stream timings use actual preceding states.",
+  "runtime_ns_per_sample": {
+    "bounded": 761.2431717555057,
+    "full_compiled": 2181.6709792421366,
+    "native_xgboost_batch_plus_state": 2607.26467713185
+  },
+  "single_step_p95_ns": {
+    "bounded": 5400.0,
+    "full_compiled": 8200.0,
+    "native_xgboost_score_only": 297564.99999999994
+  },
+  "platform": "Windows-11-10.0.26200-SP0"
+}

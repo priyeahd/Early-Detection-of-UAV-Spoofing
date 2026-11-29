@@ -1,0 +1,5 @@
+{
+  "scenario_holdout": "Train and tune on other scenario types; test only withheld scenario. Does not establish independent simulator seeds.",
+  "heading": "Causal velocity-derived heading change over 1 second, suppressed at speeds <=0.2m/s and gaps.",
+  "voting": "Fixed majority and unanimous rules, not retuned on test. Neither reproduces missing paper waypoint stages."
+}

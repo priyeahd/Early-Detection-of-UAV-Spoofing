@@ -1,0 +1,122 @@
+{
+  "schemas": {
+    "barometer.csv": [
+      [
+        "time_usec",
+        "temperature",
+        "absolute_pressure",
+        "pressure_altitude"
+      ]
+    ],
+    "gps.csv": [
+      [
+        "time_usec",
+        "time_utc_usec",
+        "latitude_deg",
+        "longitude_deg",
+        "altitude",
+        "eph",
+        "epv",
+        "velocity",
+        "velocity_east",
+        "velocity_north",
+        "velocity_up",
+        "attack_enabled"
+      ]
+    ],
+    "groundtruth.csv": [
+      [
+        "time_usec",
+        "latitude_rad",
+        "longitude_rad",
+        "altitude",
+        "velocity_east",
+        "velocity_north",
+        "velocity_up",
+        "attitude_q_w",
+        "attitude_q_x",
+        "attitude_q_y",
+        "attitude_q_z"
+      ]
+    ],
+    "imu.csv": [
+      [
+        "orientation_x",
+        "orientation_y",
+        "orientation_z",
+        "orientation_w",
+        "orientation_covariance_1",
+        "orientation_covariance_2",
+        "orientation_covariance_3",
+        "orientation_covariance_4",
+        "orientation_covariance_5",
+        "orientation_covariance_6",
+        "orientation_covariance_7",
+        "orientation_covariance_8",
+        "orientation_covariance_9",
+        "angular_velocity_x",
+        "angular_velocity_y",
+        "angular_velocity_z",
+        "angular_velocity_covariance_1",
+        "angular_velocity_covariance_2",
+        "angular_velocity_covariance_3",
+        "angular_velocity_covariance_4",
+        "angular_velocity_covariance_5",
+        "angular_velocity_covariance_6",
+        "angular_velocity_covariance_7",
+        "angular_velocity_covariance_8",
+        "angular_velocity_covariance_9",
+        "linear_acceleration_x",
+        "linear_acceleration_y",
+        "linear_acceleration_z",
+        "linear_acceleration_covariance_1",
+        "linear_acceleration_covariance_2",
+        "linear_acceleration_covariance_3",
+        "linear_acceleration_covariance_4",
+        "linear_acceleration_covariance_5",
+        "linear_acceleration_covariance_6",
+        "linear_acceleration_covariance_7",
+        "linear_acceleration_covariance_8",
+        "linear_acceleration_covariance_9",
+        "time_usec",
+        "seq"
+      ]
+    ],
+    "magnetometer.csv": [
+      [
+        "time_usec",
+        "magnetic_field_x",
+        "magnetic_field_y",
+        "magnetic_field_z",
+        "magnetic_field_covariance_1",
+        "magnetic_field_covariance_2",
+        "magnetic_field_covariance_3",
+        "magnetic_field_covariance_4",
+        "magnetic_field_covariance_5",
+        "magnetic_field_covariance_6",
+        "magnetic_field_covariance_7",
+        "magnetic_field_covariance_8",
+        "magnetic_field_covariance_9"
+      ]
+    ],
+    "raw_gps.csv": [
+      [
+        "time_usec",
+        "time_utc_usec",
+        "latitude_deg",
+        "longitude_deg",
+        "altitude",
+        "eph",
+        "epv",
+        "velocity",
+        "velocity_east",
+        "velocity_north",
+        "velocity_up",
+        "attack_enabled"
+      ]
+    ]
+  },
+  "mission_seed_candidate_files": [],
+  "msstp_oad": "Blocked as exact reimplementation: no preset mission waypoint sequence available in inspected sensor schemas/files. Current prediction-error ensemble remains an explicitly adapted baseline.",
+  "lineage": "Exact duplicate files excluded before splitting; common simulation seed/route-family independence cannot be established from available exports. Scenario holdout is a supplementary check, not proof of seed independence."
+}

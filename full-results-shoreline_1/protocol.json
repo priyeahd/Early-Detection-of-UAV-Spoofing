@@ -1,0 +1,9 @@
+{
+  "normal_alarm_fraction_budget": 0.01,
+  "false_alarm_starts_per_hour_budget": 1.0,
+  "selection": "validation only: maximize event detection, then minimize median delay, occupancy and false starts",
+  "scores": "uncalibrated ranking scores, including discrete ensemble vote fraction",
+  "raw_onset": "first positive raw GPS flag; gaps do not split attacks; uncertain onsets excluded from exact-delay summaries",
+  "history": "Previously inspected source test collection; no claim of a new blind test",
+  "source_code_sha256": "df15018b4a564dfebcf5992e264bc31421f043ef315caa53d109470474062689"
+}

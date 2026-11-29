@@ -1,0 +1,4 @@
+trees,alarm_disagreements,disagreement_fraction,note
+25,137,0.0015755275717325053,Diagnostic ablation only; fixed truncation has no certificate and was not selected on test.
+50,81,0.0009315163015352769,Diagnostic ablation only; fixed truncation has no certificate and was not selected on test.
+100,24,0.0002760048300845265,Diagnostic ablation only; fixed truncation has no certificate and was not selected on test.

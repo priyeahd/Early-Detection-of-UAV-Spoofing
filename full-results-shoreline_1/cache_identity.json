@@ -1,0 +1,11 @@
+{
+  "models": "0c02206d7f088c4df76bcef4150cb9d2d8415ce628f980f6ca6e7d0adc65fc97",
+  "data": {
+    "predictor_train.csv": "02e0155b9c27d3df9e8c84f9db341fca5393141d8c6de89c66d828beea380159",
+    "test.csv": "b9deb503722a77bbea3a88caec829360edd1e6bcbf14ba0d9d7823b80fa1d8df",
+    "train.csv": "0a972361441f48abfa7cf87f07180cf331f08e44b62fe00f058c7294953b4b0e",
+    "validation.csv": "df8e60016cf13e117460d59a00bd83f32d160c521e1171bab38709a7f3a2cf8c"
+  },
+  "budget_hour": 1.0,
+  "budget_occupancy": 0.01
+}

@@ -1,0 +1,38 @@
+{
+  "completed": [
+    "final_comparison.csv",
+    "adaptive_summary.json",
+    "component_runtime_summary.csv",
+    "feature_ablations.csv",
+    "sampling_robustness.csv",
+    "sampling_rate_aware.csv",
+    "scenario_heading_ablations.csv",
+    "voting_ablations.csv",
+    "flight_bootstrap.csv",
+    "input_feasibility.json",
+    "unsafe_truncation_ablation.csv"
+  ],
+  "missing": [],
+  "explicit_limitations": [
+    "Exact MSSTP-OAD remains unavailable without mission waypoints; evaluated method is documented adaptation.",
+    "Simulator seed/family independence cannot be proved from these exports; scenario holdouts are supplementary.",
+    "Runtime is host inference-only, not sensor-delivery or onboard end-to-end latency.",
+    "Sampling study refits XGBoost at 5/2Hz under both fixed and rate-aware gap policies; other detector families not refitted at each cadence.",
+    "Ablations use their native full available timelines; main method comparison uses common post-warmup timestamps.",
+    "False-alarm budget is a validation ceiling, not equality of achieved rates or a statistical guarantee on future flights.",
+    "Previously inspected test collection; only about 1.11 normal hours on common grid; no real-flight generalization claim."
+  ],
+  "artifact_hashes": {
+    "final_comparison.csv": "df5446c1d1d539615df43435fe766a192702436a7d41aa9fd5b61d4b21b0b401",
+    "adaptive_summary.json": "2b578aa5de75f8b7563ee0567165a6a0b8d16f692348762c1ce67c3cff178892",
+    "component_runtime_summary.csv": "9e1a6849ba39131bd6729b2fb8d1eb8c13db2eb8631cbc8aaf3e3ba641c81bac",
+    "feature_ablations.csv": "d889f9c0f9d4a791dc9acc182892bb0cbf9b52bc3861494318c4067d923e4a7b",
+    "sampling_robustness.csv": "d0f0adaf86be081a6f6f7305245abd7cfe86f168fa37a89b147b03296732f44f",
+    "sampling_rate_aware.csv": "d87e6599d215b0a9497df91b17d2aaf688f7e4e2674ce41f31ed9fccb4e5cfa1",
+    "scenario_heading_ablations.csv": "c047e9078a3697060e4d971688acbb18fd6946c05b5263b36c551e81cf6aecd8",
+    "voting_ablations.csv": "e111a32a813c6a6032326d5b0b32ce18c50e258500d59ee6c6ba36cad9c89118",
+    "flight_bootstrap.csv": "54b1c3bc8185dbacb00317e512888a41ee6a37928a0136e141c4cc6d5275aca6",
+    "input_feasibility.json": "820ad3ac2aa746c7b908ddee785f1aa0c65b1c2c38d2f1191ceac36567863cb8",
+    "unsafe_truncation_ablation.csv": "a0397933d3ec07519dc813957b53d2ddb30b2f9bca589ec4c76fa1cd8cd4fc77"
+  }
+}

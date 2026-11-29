@@ -1,0 +1,8 @@
+method,median_ns,p95_ns,samples
+hgb_with_predictor,1929200.0,2200850.0,500
+lstm_window_and_model,280500.0,382804.9999999997,500
+mlp_with_predictor,1407150.0,1742204.9999999998,500
+prediction_error_ensemble,4174500.0,4500990.0,500
+svm_with_predictor,2192250.0,2501399.9999999995,500
+trajectory_prediction_and_error,692050.0,959939.9999999999,500
+xgboost_score,320500.0,445594.9999999998,500

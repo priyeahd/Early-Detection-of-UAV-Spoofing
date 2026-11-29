@@ -1,0 +1,16 @@
+{
+  "tests_passed": 19,
+  "all_selected_settings_meet_validation_budgets": true,
+  "native_margin_exact_match": true,
+  "adaptive_alarm_state_agreement": true,
+  "artifact_manifest": "94823349b7d6e812d229951d507cd026b085f0d03ad5370000038499a13b471f",
+  "code_hashes": {
+    "src\\sequential\\bounded.py": "0b5e10df5212263fea11df6e57b9f49e15a9460e1cfd3096ba1785cceaadf965",
+    "scripts\\shoreline_research.py": "df15018b4a564dfebcf5992e264bc31421f043ef315caa53d109470474062689",
+    "scripts\\research_events.py": "2354a4472451052841deb7d20c9c4a7816e5be8f560cfc6cdaeb90836e78eafb",
+    "scripts\\research_sampling.py": "1cba70be7b2ffed28945859f101b2603c4a0c649b22631e03a2cecc392e185da",
+    "scripts\\research_runtime.py": "be5c02af8549da9fddc826bce58d10e33beb3f185e00fe1a9ccfd38cd3587362",
+    "scripts\\research_supplement.py": "d6580e8f280b0bef735920f477753174e773c77072a28c435423773166a89b32",
+    "scripts\\research_finalize.py": "e9863daddaf35812e3e78a327771481dec245e0cf01a81d8e77c56da7aaa422c"
+  }
+}
